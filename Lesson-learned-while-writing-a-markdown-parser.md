@@ -84,7 +84,7 @@ Unless you know all inline rules precedence, the same kind of hardly predictable
 
 The following [flavors](https://github.com/commonmark/commonmark-spec/wiki/Markdown-Flavors) exists, but none of them tries to solves this inherent markdown complexity.
 
-The cleanest solution would be to create a subset flavor of markdown with the following features
+The cleanest solution would be to create a subset flavor of markdown with the following features. This subset seems to exist : https://github.com/jgm/djot
 
 ## Be line-based
 
