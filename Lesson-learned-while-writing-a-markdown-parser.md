@@ -1,4 +1,4 @@
-# Lesson learned while writing a commonmark/markdown parser
+# The philosophy
 
 The Markdown philosophy is quite simple: be readable as plain text.
 
@@ -6,7 +6,7 @@ Being *readable* as plain-text, does not mean to *look like* the plain text vers
 
 And so, began our journey into the Markdown parsing hell.
 
-## Line break
+# Line break
 
 Line break are rendered as a space.
 So 2 lines of markdown *may* become 1 line of output.
@@ -16,7 +16,7 @@ To add a new line, you need to end it with an invisible double-space token.
 
 That's the first "trick" you learn and need to explain to newcomers.
 
-## Lazy continuation
+# Lazy continuation
 
 Because of this line-break convention, a newline *may* still be part of the previous block.
 
@@ -27,7 +27,7 @@ Christmas Wishlist:
 Thank you !
 ```
 
-### block nesting
+## block nesting
 
 This lazy continuation can have weird effect on listing
 
@@ -68,7 +68,7 @@ Here is some examples with only 1 nesting, good luck guessing the output:
 
 ```
 
-### inline nesting
+## inline nesting
 
 Unless you know all inline rules precedence, the same kind of hardly predictable output also occur on inline elements.
 
