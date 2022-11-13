@@ -95,19 +95,24 @@ This issue alone would solve
 - remove the need for an invisible linebreak hack
 - make the whole format line-based, parser-friendly
 
-## Re-evaluate unused features
+## Features usage
 
-Markdown comes with a number of low-to-never-used features :
+Using READMEs from top 1000 stared github repo we get a set of 839 files with the following feature usage
 
-- double backtick for inline code
-- `~~~` for code block
-- tab or space mixed hr `  *   *   *  `
-- title in link/img `![alt](img.jpg "title")`
-- 1 character-wide settext headers
-- chevrons link `<https://example.com>`
-- email obfuscation (obfuscation is not protection)
-- character-level substitution
-
+|  feature         | syntax                 | matched files |
+|------------------|--------                |------------|
+| tilde code block | `~~~`                  | 2  |
+| 1-2 char settext | `\n(=\|-){1,2}\n`      | 2 |
+| `)` numbering    | `^\d+\)`               | 6  |
+| space mixed hr   | `^([-*])\s+\1\s+\1`    | 10 |
+| non-spaced quote | `^\s*>[^ >]`           | 16 |
+| splitted link    | `[name][id]` ... `[id]: url` | 19 |
+| double backtick  | ` ``text`` `           | 20 |
+| multiline quote  | `^\s*> .*\n\s*> `      | 60 |
+| chevrons link    | `<https://example.com>`| 74 |
+| link title       | `![alt](href "title")` | 170 |
+| settext header   | `\n(=\|-){3,}\n`       | 265 |
+| list usage | `^\s*\+ ` | `-`:490,`*`:415,`+`:37 |
 ## Don't rely on HTML as fallback
 
 Markdown was written with web publishing in mind.
