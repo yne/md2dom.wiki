@@ -76,8 +76,7 @@ Unless you know all inline rules precedence, the same kind of hardly predictable
 - *e[m*] : emphasis
 - *e[m*](url) : link take precedence over emphasis
 - `e[m`](url) : code take precedence over link
-- `e[m`](url) : code take precedence over link
-- *`*`[*](url) : now it's your turn to guess
+- *`*`[*](url) : now guess this one
 ```
 
 # Solutions
